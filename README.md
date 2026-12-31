@@ -195,9 +195,9 @@
 <br>fetch https://github.com/SRIIIXI/TreOnzDeskop/raw/refs/heads/main/libdrm/libdrm.pc.in
 <br>fetch https://github.com/SRIIIXI/TreOnzDeskop/raw/refs/heads/main/libdrm/libdrm_amdgpu.pc.in
 <br>chmod +x symcheck.sh
-#### Step 4: Configure, build, test, and install libdrm into /root/external/libdrm/stage
+#### Step 4: Configure, build, test, and install libdrm into /usr/local
 <br>cd /root/external/libdrm
-<br>cmake -G Ninja -S cmake/libdrm -B build/libdrm -DLIBDRM_SRC_DIR=/root/external/libdrm/third_party/libdrm -DLIBDRM_FOURCC_TOOL=/usr/local/bin/gen_table_fourcc -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/root/external/libdrm/stage
+<br>cmake -G Ninja -S cmake/libdrm -B build/libdrm -DLIBDRM_SRC_DIR=/root/external/libdrm/third_party/libdrm -DLIBDRM_FOURCC_TOOL=/usr/local/bin/gen_table_fourcc -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr/local
 <br>cmake --build build/libdrm
 <br>ctest --test-dir build/libdrm
 <br>cmake --install build/libdrm
